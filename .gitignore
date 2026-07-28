@@ -1,0 +1,55 @@
+# Secrets and local configuration
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+secrets/
+
+# System images, models and large binary data
+*.img
+*.iso
+*.raw
+*.qcow2
+*.onnx
+*.gguf
+*.safetensors
+*.bin
+models/
+datasets/
+recordings/
+backups/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+*.bak
+.cache/
+tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Build artifacts
+build/
+dist/
+*.o
+*.ko
+*.mod
+*.cmd
+Module.symvers
+modules.order
